@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name" : "DeepFocus",
+    "version": "0.0.1",
+    "description": "Block distractions during deep work sessions.",
+
+    "permissions": [
+        "storage",
+        "alarms",
+        "declarativeNetRequest"
+    ],
+
+    "action": {
+        "default_popup": "popup.html"
+    },
+
+    "background": {
+        "service_worker": "background.js"
+    }
+}
