@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>DeepFocus</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <h1>DeepFocus</h1>
+
+    <p id="status">Enter Deep Focus</p>
+
+<form id="focus-form">
+    <label for="duration">Minutes</label>
+    <input 
+        type="number" 
+        id = "duration"
+        min="1"
+        max="1000"
+        step="1"
+        value="50"
+        required>
+    <button id="start">Start session</button>
+</form>
+    <script src="popup.js"></script>
+
+
+</body>
+</html>
