@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="utf-8">
     <title>DeepFocus</title>
     <link rel="stylesheet" href="popup.css">
 </head>
@@ -10,18 +11,26 @@
 
     <p id="status">Enter Deep Focus</p>
 
-<form id="focus-form">
-    <label for="duration">Minutes</label>
-    <input 
-        type="number" 
-        id = "duration"
-        min="1"
-        max="1000"
-        step="1"
-        value="50"
-        required>
-    <button id="start">Start session</button>
-</form>
+    <form id="focus-form">
+    
+        <label for="duration">Minutes</label>
+        <div class="preset-times">
+            <button type="button" data-minutes="30">30</button>
+            <button type="button" data-minutes="60">60</button>
+            <button type="button" data-minutes="90">90</button>
+            <button type="button" data-minutes="120">120</button>
+        </div>
+
+        <input 
+            type="number" 
+            id = "duration"
+            min="1"
+            max="1000"
+            step="1"
+            value="50"
+            required>
+        <button id="start" type="submit">Start session</button>
+    </form>
     <script src="popup.js"></script>
 
 
